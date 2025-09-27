@@ -1,0 +1,33 @@
+class AppAssets {
+  static const imagePath = "assets/images/";
+  static const String background = "${imagePath}backgroundImage.png";
+  static const String splashScreen = "${imagePath}Splash screen.png";
+  static const String photo1 = "${imagePath}photo1.png";
+  static const String onBoarding = "${imagePath}onBoarding1.jpg";
+  static const String photo2 = "${imagePath}photo2.png";
+  static const String photo3 = "${imagePath}photo3.png";
+  static const String onBoarding2 = "${imagePath}onBoarding2.jpg";
+  static const String googleIcon = "${imagePath}google.svg";
+  static const String facebookIcon = "${imagePath}facebook.svg";
+  static const String appBarIcon = "${imagePath}appBarIcon.png";
+  static const String live1 = "${imagePath}live.png";
+  static const String live2 = "${imagePath}live2.png";
+  static const String live3 = "${imagePath}live3.png";
+  static const String youth = "${imagePath}youth.svg";
+  static const String heart = "${imagePath}heart.svg";
+  static const String eyes = "${imagePath}eyes.svg";
+  static const String body = "${imagePath}body.svg";
+  static const String doctor1 = "${imagePath}doctor1.png";
+  static const String doctor2 = "${imagePath}doctor2.png";
+  static const String doctor3 = "${imagePath}doctor3.png";
+  static const String doctor4 = "${imagePath}doctor4.png";
+  static const String doctor5 = "${imagePath}doctor5.png";
+  static const String live4 = "${imagePath}live4.png";
+  static const String live5 = "${imagePath}live5.png";
+  static const String live6 = "${imagePath}live6.png";
+  static const String BackgroundLive = "${imagePath}backgroundLive.png";
+  static const String findDr1 = "${imagePath}findDr1.png";
+  static const String findDr2 = "${imagePath}findDr2.png";
+  static const String findDr3 = "${imagePath}findDr3.png";
+  static const String findDr4 = "${imagePath}findDr4.png";
+}
