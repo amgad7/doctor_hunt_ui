@@ -111,7 +111,8 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
-  Widget buildBottomNavItem({required IconData icon, required int index}) {
+  Widget buildBottomNavItem({required IconData icon,
+    required int index}) {
     bool isActive = currentIndex == index;
 
     return GestureDetector(
@@ -283,7 +284,6 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                   SizedBox(height: 160.h, child: CustomManWidgets()),
 
-                  // Popular Doctor Section
                   Row(
                     children: [
                       Text(
@@ -301,7 +301,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                   HeightSpace(22),
 
-                  // Popular Doctors ListView
+
                   SizedBox(
                     height: 264.h,
                     child: ListView.builder(
@@ -379,7 +379,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                   HeightSpace(30),
 
-                  // Feature Doctor Section
+
                   Row(
                     children: [
                       Text(
@@ -397,7 +397,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                   HeightSpace(22),
 
-                  // Feature Doctors ListView
+
                   SizedBox(
                     height: 180.h,
                     child: ListView.builder(

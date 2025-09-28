@@ -43,7 +43,8 @@ class _OnBoardingScreenState extends State<OnBoardingScreen> {
         decoration: BoxDecoration(
           image: DecorationImage(
             image: AssetImage(
-              currentPage == 1 ? AppAssets.onBoarding2 : AppAssets.onBoarding,
+              currentPage == 1 ? AppAssets.onBoarding2 :
+              AppAssets.onBoarding,
             ),
             fit: BoxFit.fill,
           ),

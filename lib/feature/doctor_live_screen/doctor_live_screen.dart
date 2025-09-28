@@ -10,8 +10,8 @@ class DoctorLiveScreen extends StatefulWidget {
 }
 
 class _DoctorLiveScreenState extends State<DoctorLiveScreen> {
-  final TextEditingController _commentController = TextEditingController();
-  final ScrollController _scrollController = ScrollController();
+  final TextEditingController commentController = TextEditingController();
+  final ScrollController scrollController = ScrollController();
 
   final List<Comment> comments = [
     Comment(
@@ -115,11 +115,11 @@ class _DoctorLiveScreenState extends State<DoctorLiveScreen> {
                   height: 300.h,
                   padding: EdgeInsets.symmetric(horizontal: 20.w),
                   child: ListView.builder(
-                    controller: _scrollController,
+                    controller: scrollController,
                     itemCount: comments.length,
                     itemBuilder: (context, index) {
                       final comment = comments[index];
-                      return _buildCommentItem(comment);
+                      return buildCommentItem(comment);
                     },
                   ),
                 ),
@@ -161,7 +161,7 @@ class _DoctorLiveScreenState extends State<DoctorLiveScreen> {
 
                       Expanded(
                         child: TextField(
-                          controller: _commentController,
+                          controller: commentController,
                           decoration: InputDecoration(
                             hintText: "Add a Comment......",
                             border: InputBorder.none,
@@ -178,7 +178,7 @@ class _DoctorLiveScreenState extends State<DoctorLiveScreen> {
                       ),
 
                       GestureDetector(
-                        onTap: _addComment,
+                        onTap: addComment,
                         child: Container(
                           width: 40.w,
                           height: 40.h,
@@ -204,7 +204,7 @@ class _DoctorLiveScreenState extends State<DoctorLiveScreen> {
     );
   }
 
-  Widget _buildCommentItem(Comment comment) {
+  Widget buildCommentItem(Comment comment) {
     return Container(
       margin: EdgeInsets.only(bottom: 16.h),
       child: Row(
@@ -261,21 +261,21 @@ class _DoctorLiveScreenState extends State<DoctorLiveScreen> {
     );
   }
 
-  void _addComment() {
-    if (_commentController.text.trim().isNotEmpty) {
+  void addComment() {
+    if (commentController.text.trim().isNotEmpty) {
       setState(() {
         comments.insert(
           0,
           Comment(
             name: "You",
-            message: _commentController.text.trim(),
+            message: commentController.text.trim(),
             avatar: AppAssets.live3,
             time: "now",
           ),
         );
       });
-      _commentController.clear();
-      _scrollController.animateTo(
+      commentController.clear();
+      scrollController.animateTo(
         0,
         duration: Duration(milliseconds: 300),
         curve: Curves.easeOut,
@@ -285,8 +285,8 @@ class _DoctorLiveScreenState extends State<DoctorLiveScreen> {
 
   @override
   void dispose() {
-    _commentController.dispose();
-    _scrollController.dispose();
+    commentController.dispose();
+    scrollController.dispose();
     super.dispose();
   }
 }
