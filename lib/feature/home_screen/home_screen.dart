@@ -24,7 +24,7 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  int _currentIndex = 0;
+  int currentIndex = 0;
 
   final List<Doctor> liveDoctors = [
     Doctor(image: AppAssets.live1),
@@ -80,7 +80,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: screens[_currentIndex],
+      body: screens[currentIndex],
       bottomNavigationBar: Container(
         height: 80.h,
         decoration: BoxDecoration(
@@ -101,23 +101,23 @@ class _HomeScreenState extends State<HomeScreen> {
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,
           children: [
-            _buildBottomNavItem(icon: Icons.home, index: 0),
-            _buildBottomNavItem(icon: Icons.favorite, index: 1),
-            _buildBottomNavItem(icon: Icons.menu_book_sharp, index: 2),
-            _buildBottomNavItem(icon: Icons.chat_outlined, index: 3),
+            buildBottomNavItem(icon: Icons.home, index: 0),
+            buildBottomNavItem(icon: Icons.favorite, index: 1),
+            buildBottomNavItem(icon: Icons.menu_book_sharp, index: 2),
+            buildBottomNavItem(icon: Icons.chat_outlined, index: 3),
           ],
         ),
       ),
     );
   }
 
-  Widget _buildBottomNavItem({required IconData icon, required int index}) {
-    bool isActive = _currentIndex == index;
+  Widget buildBottomNavItem({required IconData icon, required int index}) {
+    bool isActive = currentIndex == index;
 
     return GestureDetector(
       onTap: () {
         setState(() {
-          _currentIndex = index;
+          currentIndex = index;
         });
       },
       child: Container(

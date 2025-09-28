@@ -39,7 +39,6 @@ class CustomManWidgets extends StatelessWidget {
         itemCount: colors.length,
         itemBuilder: (context, index) {
           return Container(
-            // ضروري return هنا!
             width: 80.w,
             height: 90.h,
             decoration: BoxDecoration(
